@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Picos Pardos: luz, ambiente y experiencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <h1>De Picos Pardos</h1>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#intro">Una pausa</a></li>
+                <li><a href="#cafeterias">Cafeterías</a></li>
+                <li><a href="#calificaciones">Sistema</a></li>
+                <li><a href="#mapa">Encuéntralas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <video autoplay muted loop playsinline preload="metadata" id="hero-video">
+            <source src="./VIDEOS/La Garita.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>De Picos Pardos</h1>
+                <p class="hero-subtitle">Luz, ambiente y experiencia en cafeterías de Santiago de Compostela</p>
+                <button id="scroll-btn">Descubrir</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="intro" class="fade-in intro-section">
+        <div class="container intro-card">
+            <h2>Una pausa en Santiago</h2>
+            <p class="intro-copy">Santiago de Compostela no se entiende solo a través de sus calles o su historia, sino también a través de sus espacios cotidianos. Las cafeterías funcionan como extensiones de la vida urbana: lugares donde se estudia, se trabaja, se conversa o simplemente se hace una pausa.</p>
+            <p class="intro-copy">Este proyecto propone una mirada comparativa sobre cinco cafés de la ciudad, analizando cómo factores como la luz, la limpieza, la atención o el ambiente influyen en la experiencia. Más allá del café, lo que se observa es cómo cada espacio construye una forma distinta de habitar Santiago.</p>
+        </div>
+    </section>
+
+    <section id="cafeterias">
+        <div class="container">
+            <h2>Cafeterías</h2>
+
+            <div class="cafeteria fade-in">
+                <div class="cafeteria-content">
+                    <h3>Cáscara Café</h3>
+                    <p>Cáscara Café es un espacio que cuida los detalles desde la experiencia hasta el producto. Se trata de un café de especialidad donde cada semana se introduce un origen distinto, permitiendo al cliente probar variedades que pueden venir de Colombia, Etiopía o Venezuela.</p>
+                    <p>Su carta es variada y apuesta por opciones saludables, con platos equilibrados y postres que destacan por su calidad, especialmente la tarta de queso. Además, ofrece alternativas veganas y bebidas con perfiles diferentes, desde cafés con notas de avellana o castaña hasta una amplia gama de chocolates.</p>
+                    <p>El espacio combina una terraza exterior con un interior íntimo, de luces cálidas y estética acogedora, que recuerda a un ambiente doméstico. Destaca un rincón junto a una gran ventana con cojines, especialmente adecuado para trabajar o pasar largas estancias. Cuenta con wifi gratuito, especialmente útil debido a las dificultades de cobertura móvil dentro del local.</p>
+                    <p>La atención es cercana y multicultural, con personal que maneja distintos idiomas, lo que refuerza su carácter internacional. En términos de limpieza, el espacio es cuidado y ordenado, aunque el baño, pese a ser amplio, resulta básico en comparación con el resto del local.</p>
+                    <p><strong>Horario:</strong><br>Lunes y martes de 8:00 a 18:00<br>Miércoles cerrado<br>Jueves de 8:00 a 18:00<br>Viernes y sábado de 8:00 a 20:00<br>Domingo de 8:00 a 18:00</p>
+                </div>
+                <div class="cafeteria-media">
+                    <video controls preload="metadata" playsinline>
+                        <source src="./VIDEOS/Cáscara Café.mp4" type="video/mp4">
+                    </video>
+                    <img src="./FOTOS/Cascara cafe.jpeg" alt="Cáscara Café" class="cafeteria-img">
+                </div>
+            </div>
+
+            <div class="cafeteria fade-in">
+                <div class="cafeteria-content">
+                    <h3>La Garita</h3>
+                    <p>La Garita se presenta como un espacio amplio, luminoso y con una fuerte vocación social. Su carta es extensa y permite tanto tomar un café como optar por cócteles, lo que amplía su uso más allá del consumo tradicional.</p>
+                    <p>El ambiente es dinámico, con alta intensidad sonora y constante movimiento. En ocasiones, el local acoge música en vivo y apoya a artistas emergentes, lo que refuerza su identidad cultural y juvenil. El equipo de trabajo está compuesto mayoritariamente por personas jóvenes, lo que contribuye a un trato cercano y desenfadado.</p>
+                    <p>Sus tartas son uno de los elementos más reconocibles del lugar, destacando por la variedad de sabores. Además, cuenta con terraza, lo que amplía las opciones de uso del espacio.</p>
+                    <p>Sin embargo, el nivel de ruido lo convierte en un lugar poco adecuado para trabajar o concentrarse. Uno de los aspectos más débiles del local se encuentra en los baños: aunque son amplios, presentan problemas de diseño y funcionalidad, como la altura del espejo o la incomodidad en su uso.</p>
+                    <p><strong>Horario:</strong><br>Abierto todos los días de 8:00 a 00:00</p>
+                    <p>Es un café pensado principalmente para socializar, pasar la tarde o la noche y compartir con amigos.</p>
+                </div>
+                <div class="cafeteria-media">
+                    <video controls preload="metadata" playsinline>
+                        <source src="./VIDEOS/La Garita.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="cafeteria fade-in">
+                <div class="cafeteria-content">
+                    <h3>Rua Bella</h3>
+                    <p>Rua Bella destaca especialmente por su atención y por un elemento diferencial: cada consumición se acompaña con tapas, que incluyen desde aceitunas y patatas hasta pequeñas elaboraciones como arroz, pasta, mini pizzas o sándwiches.</p>
+                    <p>Esto transforma la experiencia en una propuesta más cercana y abundante, reforzada por una carta variada, buena sazón y precios accesibles. Es un lugar pensado para compartir, tanto en familia como con amigos, donde la comida adquiere un papel central.</p>
+                    <p>El ambiente puede variar significativamente. En momentos de eventos deportivos, el ruido puede llegar a ser elevado, dificultando la conversación. Sin embargo, en otros momentos, el espacio se transforma en un entorno más tranquilo, donde es común encontrar personas mayores jugando cartas o dominó.</p>
+                    <p>No es el lugar más adecuado para trabajar, principalmente por el ruido y la dinámica social. Además, presenta problemas de cobertura móvil en el interior, aunque cuenta con terraza que ofrece una alternativa más cómoda.</p>
+                    <p><strong>Horario:</strong><br>Martes a viernes de 09:00 a 00:00<br>Sábados, domingos y festivos de 09:30 a 00:00<br>Lunes cerrado</p>
+                    <p>En conjunto, es un espacio cercano, tradicional y orientado a la convivencia.</p>
+                </div>
+                <div class="cafeteria-media">
+                    <video controls preload="metadata" playsinline>
+                        <source src="./VIDEOS/Rua Bella.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="cafeteria fade-in">
+                <div class="cafeteria-content">
+                    <h3>La Cuca</h3>
+                    <p>La Cuca ofrece una propuesta visual y temática muy marcada, con una decoración inspirada en animales de granja que la convierte en un espacio especialmente atractivo para niños y familias.</p>
+                    <p>Ubicada dentro del Centro Comercial Área Central, su experiencia está más vinculada al consumo que al refugio urbano. Su carta es amplia, con múltiples opciones dulces y saladas, y mantiene una línea de comida saludable y variada.</p>
+                    <p>El espacio es estéticamente agradable, aunque no presenta elementos especialmente distintivos frente a otros cafés analizados. La atención es correcta, pero más distante en comparación con otros cafés analizados.</p>
+                    <p>Cuenta con terraza, aunque no siempre está disponible, y dispone de baños cómodos y funcionales.</p>
+                    <p><strong>Horario:</strong><br>Martes a sábado de 9:00 a 21:00<br>Domingos de 9:00 a 15:00<br>(Cocina ininterrumpida)</p>
+                    <p>Es un lugar pensado para el ocio, especialmente familiar, más que para la experiencia sensorial o el trabajo prolongado.</p>
+                </div>
+                <div class="cafeteria-media">
+                    <video controls preload="metadata" playsinline>
+                        <source src="./VIDEOS/La Cuca.mp4" type="video/mp4">
+                    </video>
+                    <img src="./FOTOS/La Cuca.jpeg" alt="La Cuca" class="cafeteria-img">
+                </div>
+            </div>
+
+            <div class="cafeteria fade-in">
+                <div class="cafeteria-content">
+                    <h3>Espacio X</h3>
+                    <p>Espacio X, ubicado dentro del museo de arte contemporáneo de Santiago, ofrece una experiencia tranquila y funcional. Es un espacio amplio, con abundante luz natural y un ambiente que favorece la concentración.</p>
+                    <p>La atención es uno de sus puntos más fuertes, destacando por su calidad y cercanía. Aunque la carta está más orientada al café que a comidas completas, los productos destacan por su calidad, especialmente los alfajores argentinos, que funcionan como elemento distintivo.</p>
+                    <p>El local cuenta con buena conexión wifi, sillas cómodas y juegos de mesa tanto para niños como para adultos, lo que amplía su uso más allá del consumo individual.</p>
+                    <p>El baño es compartido con el propio museo, aunque esto genera una experiencia menos independiente respecto al resto del local.</p>
+                    <p><strong>Horario:</strong><br>11:00 a 14:00<br>17:00 a 20:00</p>
+                    <p>Es un espacio ideal para trabajar, estudiar o pasar tiempo de forma tranquila, con un equilibrio entre funcionalidad y confort.</p>
+                </div>
+                <div class="cafeteria-media">
+                    <video controls preload="metadata" playsinline>
+                        <source src="./VIDEOS/Espacio X.mp4" type="video/mp4">
+                    </video>
+                    <img src="./FOTOS/Espacio X.jpeg" alt="Espacio X" class="cafeteria-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calificaciones" class="fade-in">
+        <div class="container">
+            <h2>Sistema de Calificación</h2>
+            <div class="calificaciones-grid">
+                <div class="calificacion-card">
+                    <h3>Cáscara Café</h3>
+                    <div class="barra" data-value="5"><span>Limpieza</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Atención</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Calidad - precio</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Ambiente</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Intensidad sensorial</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Luces</span><div class="progress"></div></div>
+                </div>
+                <div class="calificacion-card">
+                    <h3>La Garita</h3>
+                    <div class="barra" data-value="4"><span>Limpieza</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Atención</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Calidad - precio</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Ambiente</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Intensidad sensorial</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Luces</span><div class="progress"></div></div>
+                </div>
+                <div class="calificacion-card">
+                    <h3>Rua Bella</h3>
+                    <div class="barra" data-value="3"><span>Limpieza</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Atención</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Calidad - precio</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Ambiente</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Intensidad sensorial</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Luces</span><div class="progress"></div></div>
+                </div>
+                <div class="calificacion-card">
+                    <h3>La Cuca</h3>
+                    <div class="barra" data-value="4"><span>Limpieza</span><div class="progress"></div></div>
+                    <div class="barra" data-value="3"><span>Atención</span><div class="progress"></div></div>
+                    <div class="barra" data-value="3"><span>Calidad - precio</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Ambiente</span><div class="progress"></div></div>
+                    <div class="barra" data-value="3"><span>Intensidad sensorial</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Luces</span><div class="progress"></div></div>
+                </div>
+                <div class="calificacion-card">
+                    <h3>Espacio X</h3>
+                    <div class="barra" data-value="5"><span>Limpieza</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Atención</span><div class="progress"></div></div>
+                    <div class="barra" data-value="4"><span>Calidad - precio</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Ambiente</span><div class="progress"></div></div>
+                    <div class="barra" data-value="3"><span>Intensidad sensorial</span><div class="progress"></div></div>
+                    <div class="barra" data-value="5"><span>Luces</span><div class="progress"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mapa" class="fade-in map-section">
+        <div class="container map-container">
+            <div class="map-header">
+                <h2>Encuéntralas aquí</h2>
+                <p class="section-subtitle">Cinco espacios para vivir Santiago desde distintas experiencias.</p>
+            </div>
+            <div class="map-grid">
+                <div id="map"></div>
+                <div class="map-cards">
+                    <div class="map-card">
+                        <strong>Luces cálidas</strong>
+                        <p>Espacios que dialogan con la lluvia compostelana y la piedra gallega.</p>
+                    </div>
+                    <div class="map-card">
+                        <strong>Ambiente sensorial</strong>
+                        <p>Cada cafetería revela su propia forma de habitar la ciudad.</p>
+                    </div>
+                    <div class="map-card">
+                        <strong>Ruta premium</strong>
+                        <p>Un recorrido elegante, íntimo y cinematográfico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
